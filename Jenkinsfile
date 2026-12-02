@@ -3,8 +3,7 @@ pipeline {
 
     environment {
         REGISTRY = "localhost:5000"
-        IMAGE_NAME = "ab1-app"
-        DOCKER_CMD = '"C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe"'
+        IMAGE_NAME = "devops-app"
     }
 
     stages {
